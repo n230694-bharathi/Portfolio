@@ -16,7 +16,15 @@ header {
     color: white;
     padding: 25px;
     text-align: center;
+    display:flex;
+    flex-direction: row;
 }
+
+.header-info{
+    flex:auto;
+}
+
+
 
 header h1 {
     margin-bottom: 10px;
@@ -28,7 +36,8 @@ header h1 {
     object-fit:cover;
     object-position:top;
     border:3px solid white;
-    display:block;
+    flex:auto;
+    margin-right: 100px;
 }
 
 nav {
@@ -94,4 +103,11 @@ a {
     section {
         width: 92%;
     }
+}
+
+.certificate-image{
+    width:100%;
+    height: 100%;
+    display:flex;
+    object-fit: contain;
 }
